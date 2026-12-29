@@ -4,7 +4,7 @@ minNum = lambda *args : min(args)
 
 def main():
     nums = []
-    size = int(input("Ennter a number : "))
+    size = int(input("Enter a number : "))
 
     for no in range(size):
         values = int(input(f"Enter a value for element {no + 1} : "))
